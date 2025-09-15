@@ -11,9 +11,7 @@ open class BaseViewModel : ViewModel(){
     /**
      * Función genérica para evitar repetición en los fetch
      */
-    /**
-     * Función genérica para evitar repetición en los fetch
-     */
+
     fun <T> fetchData(
         stateFlow: MutableStateFlow<Resource<T>>,
         useCase: suspend () -> Flow<Resource<T>>

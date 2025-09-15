@@ -7,7 +7,7 @@ import com.example.tmdbunlamkmm.android.data.model.response.tvShow.TVShowDetailR
 import com.example.tmdbunlamkmm.android.data.model.response.tvShow.TVShowTopRatedResponse
 import com.example.tmdbunlamkmm.android.data.source.remote.Endpoints
 import com.example.tmdbunlamkmm.android.data.source.remote.TMDBApi
-import com.example.tmdbunlamkmm.android.data.source.remote.buildUrl
+import com.example.tmdbunlamkmm.data.source.remote.buildUrl
 import com.example.tmdbunlamkmm.android.domain.model.Episode
 import com.example.tmdbunlamkmm.android.domain.model.TVShow
 import com.example.tmdbunlamkmm.android.domain.model.TVShowDetail

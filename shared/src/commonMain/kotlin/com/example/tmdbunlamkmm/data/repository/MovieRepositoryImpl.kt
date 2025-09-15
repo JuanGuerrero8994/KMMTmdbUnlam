@@ -14,7 +14,7 @@ import com.example.tmdbunlamkmm.android.data.model.response.person.PersonRespons
 import com.example.tmdbunlamkmm.android.data.model.response.video.MovieVideoResponse
 import com.example.tmdbunlamkmm.android.data.source.remote.Endpoints
 import com.example.tmdbunlamkmm.android.data.source.remote.TMDBApi
-import com.example.tmdbunlamkmm.android.data.source.remote.buildUrl
+import com.example.tmdbunlamkmm.data.source.remote.buildUrl
 import com.example.tmdbunlamkmm.android.domain.model.Cast
 import com.example.tmdbunlamkmm.android.domain.model.Movie
 import com.example.tmdbunlamkmm.android.domain.model.MovieDetail

@@ -1,4 +1,4 @@
-package com.example.tmdbunlamkmm.android.di
+package com.example.tmdbunlamkmm.di
 
 
 import com.example.tmdbunlamkmm.android.data.repository.MovieRepositoryImpl
@@ -8,10 +8,7 @@ import com.example.tmdbunlamkmm.android.domain.repository.MovieRepository
 import com.example.tmdbunlamkmm.android.domain.repository.TVShowRepository
 import com.example.tmdbunlamkmm.android.domain.usecases.MovieUseCase
 import com.example.tmdbunlamkmm.android.domain.usecases.TVShowUseCase
-import com.example.tmdbunlamkmm.android.presentation.screen.movie.MovieViewModel
-import com.example.tmdbunlamkmm.android.presentation.screen.tvShowTopRated.TVShowViewModel
 import io.ktor.client.HttpClient
-import org.koin.compose.viewmodel.dsl.viewModel
 import org.koin.dsl.module
 
 
@@ -28,14 +25,5 @@ private val domainModule = module {
 }
 
 
-
-val uiModule = module {
-    viewModel { MovieViewModel(get()) }
-    viewModel { TVShowViewModel(get()) }
-}
-
-
-
-
-var androidModules = listOf(uiModule,domainModule, dataModule)
+var sharedModules = listOf(domainModule, dataModule)
 

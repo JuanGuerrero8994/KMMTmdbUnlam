@@ -1,7 +1,8 @@
 package com.example.tmdbunlamkmm
 
 import android.app.Application
-import com.example.tmdbunlamkmm.android.di.*
+import com.example.tmdbunlamkmm.android.di.androidModule
+import com.example.tmdbunlamkmm.di.initKoin
 
 
 class MyApp : Application(){
@@ -9,7 +10,7 @@ class MyApp : Application(){
         super.onCreate()
 
         initKoin {
-            modules(androidModules)
+            modules(androidModule)
         }
     }
 }
